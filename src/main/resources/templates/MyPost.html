@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="www.thymeleaf.org">
+<head >
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+<div th:each="myPost:${mypost}">
+<p th:text="${myPost.getTitle}"></p>
+<p></p>
+<p></p>
+</div>
+
+</body>
+</html>

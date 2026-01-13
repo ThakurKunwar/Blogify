@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>User Profile</title>
+</head>
+<body>
+
+<!-- Header -->
+<th:block th:insert="~{Header.html}"></th:block>
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <div class="card shadow-sm">
+                <div class="card-header bg-primary text-white text-center">
+                    <h4 class="mb-0">User Profile</h4>
+                </div>
+
+                <div class="card-body">
+                    <p class="mb-2">
+                        <strong>Username:</strong>
+                        <span th:text="${user.username}"></span>
+                    </p>
+
+                    <p class="mb-2">
+                        <strong>First Name:</strong>
+                        <span th:text="${user.fname}"></span>
+                    </p>
+
+                    <p class="mb-2">
+                        <strong>Last Name:</strong>
+                        <span th:text="${user.lname}"></span>
+                    </p>
+
+                    <p class="mb-0">
+                        <strong>Role:</strong>
+                        <span class="badge bg-secondary" th:text="${user.role}"></span>
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
